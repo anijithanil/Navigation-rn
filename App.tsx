@@ -1,12 +1,16 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
+import PurpleScreen from './src/screens/PurpleScreen';
+import { NavigationContainer } from '@react-navigation/native';
+import MainStackNavigator from './src/navigation/MainStackNavigator';
+import MyTabs from './src/navigation/MyTabs';
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+     <NavigationContainer>
+      {/* <MainStackNavigator/> */}
+      <MyTabs/>
+     </NavigationContainer>
   );
 }
 
